@@ -2,7 +2,7 @@
 layout: page
 title: Wildlife Conservation 
 description: Wildlife and ecosystem health are critical to One Health
-img: assets/img/PREDICT_pic1.JPG
+img: assets/img/wildlife_pic1.jpg
 importance: 8
 category: work
 related_publications: true
@@ -13,9 +13,9 @@ div.caption {
 }
 </style>
 
-The PREDICT and PREDICT-2 projects (2009-2019) were global programs aimed at strengthening global capacity for the detection of viruses with pandemic potential that could move between animals and people.
-
-The programs were focused on developing diagnostic capacity within in-country laboratories, improving or developing emerging virus field surveillance systems and the capacity to conduct behavioral risk research, while identifying drivers of emergence, social and potential control points within economic systems and human behaviors to reduce the risk of emergence.
+Wildlife health and conservation is a necessary component of One Health. Like ecosystem health, optimizing the health of our natural systems, including wildlife trophic networks, competition, and disease systems, is linked to human and domestic animal health and wellbeing. 
+ 
+Much of my research has focused on human-domestic animal-wildlife-ecosystem interactions, particularly in considering wildlife as susceptible hosts at risk of disease (e.g., chytrid in amphibians and white nose syndrome in bats), sentinal hosts (e.g., non-human primates and yellow fever outbreaks, corvids and West Nile virus), and as reservoirs of diseases (e.g., flying foxes and Nipah virus or rodents and hantaviruses).
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -38,27 +38,4 @@ The programs were focused on developing diagnostic capacity within in-country la
 - Pandemic mitigation measures, such as direct forest protection payments, could achieve a 40% reduction in risk, and pandemic prevention costs over a 10-year period would only equal ~2% of the global costs of the COVID-19 pandemic.
 - we successfully trained, supported, and networked >6,000 wildlife, veterinary, and human health professionals from local, subnational, and national levels and facilitated knowledge-sharing and ongoing working relationships, breaking down historical barriers between sectors and disciplines.
 - Our partner laboratories, who used PREDICT protocols, were the first to be able to diagnose COVID-19 during the early days of the pandemic, before the WHO assay was available.
-
-We appreciate all the contributions of our partners and stakeholders.
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/PREDICT_stake2011.jpg" title="Partners in PREDICT 2011" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    PREDICT partners at one of our first meetings in Kuala Lumpur, Malaysia at our international PREDICT meeting in 2011.
-</div>
-
-This work was a collaboration that was led by University of California, Davis, EcoHealth Alliance, Wildlife Conservation Society, the Smithsonian Institute, and Metabiota and included many in-country and global partners. 
-
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/PREDICT_part_logs.png" title="PREDICT partner logos" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-
-
-These programs were funded by the United States Agency for International Development's (USAID's) Emerging Pandemic Threats Program.
 
