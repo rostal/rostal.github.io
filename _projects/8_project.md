@@ -1,7 +1,7 @@
 ---
 layout: page
-title: PREDICT 
-description: USAID's Pandemic Emerging Threats Program
+title: Wildlife Conservation 
+description: Wildlife and ecosystem health are critical to One Health
 img: assets/img/PREDICT_pic1.JPG
 importance: 8
 category: work
