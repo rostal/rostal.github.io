@@ -19,17 +19,17 @@ Much of my research has focused on human-domestic animal-wildlife-ecosystem inte
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/PREDICT_pic2.JPG" title="Rodent sampling" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/wildlife_pic2.jpg" title="Bat sampling" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/PREDICT_pic3.JPG" title="Rhesus macaques" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/wildlife_pic3" title="Rhesus macaque being sampled" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/PREDICT_pic4.JPG" title="Releasing a flying fox" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/wildlife_pic4.jpg" title="Lion in a national park" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Left sampling a rodent under anesthesia. Middle, macaques that were part of the troop that we sampled in Bangladesh. Right, releasing a flying fox after sampling in Bangladesh.
+    Left insectivorous bat. Middle, sampling a macaque. Right, a young lion.
 </div>
 
 - As a EcoHealth Alliance's Surveillance Coordinator, Outbreak Coordinator, Latin American Regional Lead and Bangladesh Country Liaison I worked directly with and/or supported teams in Mexico, Bolivia, Brazil, Colombia, Bangladesh, Malaysia, India, Indonesia, Thailand and China and was part of the global surveillance team for all 30+ countries that were part of PREDICT and PREDICT-2.
