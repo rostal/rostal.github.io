@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Open RVFCast
-description: An open-access system to improve predictions of RVF outbreaks                    
+description: "An open-access system to improve predictions of RVF outbreaks "
 img: assets/img/RVFCast_pic1.jpg
 importance: 1
 category: work
