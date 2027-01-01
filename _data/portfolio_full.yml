@@ -3,19 +3,19 @@
   img: RVFCast_pic1.jpg
   url: https://rostal.github.io/projects/1_project/
 - title: REMIT
-  description: Rift Valley Fever Epidemiology and Modelling to Inform Vaccine Efficacy Trials
+  description: RVFV Epidemiology and Modelling to Inform Vaccine Efficacy Trials
   img: REMIT_img1.png
   url: https://rostal.github.io/projects/2_project/
-- title: Endemic Rift Valley Fever virus
-  description: Understanding endemic RVF transmission in distinct African regions
+- title: Endemic Rift Valley Fever
+  description: Examining endemic RVF transmission in distinct African regions
   img: RVF_ILRI.png
   url: https://rostal.github.io/projects/3_project/
 - title: One Health
   description: Management and analysis of One Health data
   img: OH_img1.png
   url: https://rostal.github.io/projects/4_project/
-- title: Rift Valley fever
-  description: Rift Valley fever virus epidemiology and ecology
+- title: Rift Valley Fever
+  description: RVFV epidemiology and ecology in South Africa
   img: RVF_pic1.png
   url: https://rostal.github.io/projects/5_project/
 - title: CCHF
@@ -27,7 +27,7 @@
   img: PREDICT_pic1.JPG
   url: https://rostal.github.io/projects/7_project/
 - title: Wildlife Conservation
-  description: Wildlife focused research
+  description: Wildlife health is critical to One Health
   img: wildlife_pic1.jpg
   url: https://rostal.github.io/projects/8_project/
 - title: Science communication products
