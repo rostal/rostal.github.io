@@ -1,7 +1,7 @@
 ---
 layout: page
 title: REMIT 
-description: Rift Valley Fever Epidemiology and Modelling to Inform Vaccine Efficacy Trials
+description: RVFV Epidemiology and Modelling to Inform Vaccine Efficacy Trials
 img: assets/img/REMIT_cover1.png
 importance: 2
 category: work

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Endemic RVFV 
-description: Understanding endemic Rift Valley Fever (RVF) transmission in distinct African regions
+title: Endemic Rift Valley Fever 
+description: Understanding endemic RVF transmission in distinct African regions
 img: assets/img/RVF_ILRI.png
 importance: 3
 category: work

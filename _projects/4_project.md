@@ -2,7 +2,7 @@
 layout: page
 title: One Health  
 description: Management and analysis of One Health data
-img: assets/img/OHPower.jpg
+img: assets/img/OH_img1.png
 importance: 4
 category: work
 related_publications: true
