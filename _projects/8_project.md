@@ -38,4 +38,6 @@ Bats are important ecosystem contributors, they pollinate and disperse seeds of 
   2. We need to understand how bats are able to tolerate these pathogens, especially viruses, to help us devise new treatment for people and other animals. 
   3. We need to understand how to help people change their behavior to reduce their contact with bats, including hunting, butchering, consuming and collecting guano (feces) from bats. 
   
-A One Health approach including virologists, wildlife veterinarians, bat biologists and conservationists 
+A One Health approach including virologists, wildlife veterinarians, bat biologists and conservationists, socio-behavioral researchers, epidemiologists and more to prevent spillover of viruses from bats to humans and other animals while ensuring we preserve the ecosystem services bats provide.
+
+
