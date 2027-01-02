@@ -40,4 +40,6 @@ Bats are important ecosystem contributors, they pollinate and disperse seeds of 
   
 A One Health approach including virologists, wildlife veterinarians, bat biologists and conservationists, socio-behavioral researchers, epidemiologists and more to prevent spillover of viruses from bats to humans and other animals while ensuring we preserve the ecosystem services bats provide.
 
+Non-human primates are our nearest animal relatives. While some species do well living amid human communities and can have frequent contact with people and livestock, many other species are at the brink of extinction facing habitat loss and fragmentation, hunting and the wildlife trade and infectious diseases. Research we did during PREDICT examined the health and pathogens some non-human primates carried in pristine forest, disturbed forest and in urban parks. Wildlife veterinarians have important contributions to develop One Health plans to preserve primates' health and support their conservation.
 
+Lions and large carnivores are often keystone species, which are critical to keeping wildlife ecosystems in balance. They are also often in conflict with humans and livestock. One Health solutions involving local communities, ecologists, government agencies and others are needed to identify ways to conserve large carnivores while protecting people and their livelihoods.
