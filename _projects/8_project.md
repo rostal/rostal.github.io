@@ -32,4 +32,10 @@ Much of our research has focused on human-domestic animal-wildlife-ecosystem int
     Left insectivorous bat. Middle, sampling a macaque. Right, a young lion.
 </div>
 
+Bats are important ecosystem contributors, they pollinate and disperse seeds of over 500 plant species and they eat insects, helping farmers by providing biological control of agricultural pests. These ecosystem services require that bats and their ecosystems be conserved. At the same time, people need to learn to live safely with bats. Their unique physiology allows them to host many pathogens without becoming physically sick. This is important for people because:
 
+  1. Bats host many pathogens that can make people and other animals very sick and 
+  2. We need to understand how bats are able to tolerate these pathogens, especially viruses, to help us devise new treatment for people and other animals. 
+  3. We need to understand how to help people change their behavior to reduce their contact with bats, including hunting, butchering, consuming and collecting guano (feces) from bats. 
+  
+A One Health approach including virologists, wildlife veterinarians, bat biologists and conservationists 
